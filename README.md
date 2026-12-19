@@ -1,5 +1,7 @@
 # CineTrace
 
+> **Note:** CineTrace is no longer hosted. It was shut down in December 2026.
+
 **South Indian Cinema… traced.**
 
 A cinema curiosity engine for exploring the collaboration networks, career arcs, and hidden connections between actors across Telugu, Tamil, Malayalam, and Kannada films.
